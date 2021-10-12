@@ -1,1 +1,5 @@
-Matt, put your diagram here.
+## Prototype
+
+![](https://github.com/CMPUT301F21T29/OneHabitTwoHabit-MyHabitYouHabit/blob/main/_static/Habit%20Tracker%20Prototype.png)
+
+## Storyboard
