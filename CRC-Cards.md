@@ -29,3 +29,7 @@ Add an image to the `_static/` directory, and then link the image in this Wiki p
 ## CommentFeedActivity Comment CommentFeedEdit CommentFeedAdapter
 
 ![](https://github.com/CMPUT301F21T29/OneHabitTwoHabit-MyHabitYouHabit/blob/main/_static/CommentFeedActivites%20CRC.PNG)
+
+## HabitEvent CRC Card:
+
+![](https://github.com/CMPUT301F21T29/OneHabitTwoHabit-MyHabitYouHabit/blob/main/_static/HabitEvent%20CRC%20card.PNG)
