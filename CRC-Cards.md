@@ -19,3 +19,5 @@ Add an image to the `_static/` directory, and then link the image in this Wiki p
 ![](https://github.com/CMPUT301F21T29/OneHabitTwoHabit-MyHabitYouHabit/blob/main/_static/EditHabitActivity%20CRC%20card.png)
 
 ![](https://github.com/CMPUT301F21T29/OneHabitTwoHabit-MyHabitYouHabit/blob/main/_static/Feed%20CRC.PNG)
+
+![](https://github.com/CMPUT301F21T29/OneHabitTwoHabit-MyHabitYouHabit/blob/main/_static/FeedActivies%20CRC.PNG)
