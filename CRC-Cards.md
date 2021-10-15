@@ -33,3 +33,8 @@ Add an image to the `_static/` directory, and then link the image in this Wiki p
 ## HabitEvent CRC Card:
 
 ![](https://github.com/CMPUT301F21T29/OneHabitTwoHabit-MyHabitYouHabit/blob/main/_static/HabitEvent%20CRC%20card.PNG)
+
+## Profile (unique user) CRC Card:
+
+![](https://github.com/CMPUT301F21T29/OneHabitTwoHabit-MyHabitYouHabit/blob/main/_static/Profile%20CRC.png)
+
